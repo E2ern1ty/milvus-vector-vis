@@ -1,0 +1,7 @@
+streamlit
+pymilvus
+scikit-learn
+umap-learn
+plotly
+pandas
+numpy
