@@ -2,6 +2,8 @@
 
 基于 Streamlit 的 Milvus 向量可视化工具，支持 t-SNE / UMAP 降维与交互式散点图，自动适配任意 Collection Schema。
 
+<img width="1920" height="838" alt="image" src="https://github.com/user-attachments/assets/945e7d7c-ab88-4a80-b654-b5eb050b6f3a" />
+
 ## 功能特性
 
 - **自动适配 Schema** — 自动检测向量字段与标量字段，无需硬编码字段名
